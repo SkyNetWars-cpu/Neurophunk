@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NexusLocal</string>
+    <string name="nav_chat">Чат</string>
+    <string name="nav_work">Работа</string>
+    <string name="nav_research">Поиск</string>
+    <string name="nav_memory">Память</string>
+    <string name="nav_models">Модели</string>
+    <string name="notification_channel_worker">Фоновые задачи и загрузки</string>
+    <string name="notification_channel_worker_desc">Уведомления о загрузке GGUF-моделей, исследованиях и выполнении задач работника</string>
+</resources>

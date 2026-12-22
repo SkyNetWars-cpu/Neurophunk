@@ -1,0 +1,6 @@
+{
+  "name": "NexusLocal",
+  "description": "Локальная AI-рабочая станция для Android: GGUF/llama.cpp, долговременная память FTS5, сжатие контекста, исследования, автономный работник, Document Lab и бинарный анализатор.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
